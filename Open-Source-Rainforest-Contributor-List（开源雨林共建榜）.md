@@ -1,1 +1,1 @@
-Open Source Rainforest Contributor List（开源雨林共建英雄榜）
+## 开源雨林共建英雄榜
